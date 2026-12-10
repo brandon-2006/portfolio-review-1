@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RPS-001 | Final Product</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <h2>Brandon's Portfolio</h2>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#projects">Projects</a></li>
+                <li><a href="rps-001.html">RPS-001 Article</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <article>
+            <h1>RPS-001 — Rock, Paper, Scissors</h1>
+
+            <section>
+                <h2>Project Overview</h2>
+                <p>
+                    RPS-001 is a Rock, Paper, Scissors web application
+                    built with Python and Flask. The project allows
+                    users to play against a computer opponent, create
+                    accounts, sign in, and access their personal
+                    game history.
+                </p>
+            </section>
+
+            <section>
+                <h2>Problem</h2>
+                <p>
+                    The original game allowed users to play individual
+                    rounds but did not provide a way to save results
+                    or maintain personal records.
+                </p>
+            </section>
+
+            <section>
+                <h2>Solution</h2>
+                <p>
+                    I expanded the original application by implementing
+                    user accounts, password hashing, private game
+                    history, and account settings.
+                </p>
+            </section>
+
+            <section>
+                <h2>Features</h2>
+                <ul>
+                    <li>Play Rock, Paper, Scissors against the computer.</li>
+                    <li>Register a new account.</li>
+                    <li>Sign in and sign out.</li>
+                    <li>Securely hash user passwords.</li>
+                    <li>Save game results to an SQLite database.</li>
+                    <li>View private game history.</li>
+                    <li>Update account usernames.</li>
+                    <li>Keep each user's game records separate.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>Technology Used</h2>
+                <ul>
+                    <li>Python</li>
+                    <li>Flask</li>
+                    <li>SQLite</li>
+                    <li>HTML and CSS</li>
+                    <li>Pytest</li>
+                    <li>Playwright</li>
+                    <li>GitHub Actions</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>Testing and Verification</h2>
+                <p>
+                    I tested the application using automated tests
+                    and manual browser testing.
+                </p>
+                <ul>
+                    <li>23 non-browser tests passed.</li>
+                    <li>6 Chromium browser tests passed.</li>
+                    <li>Black formatting checks passed.</li>
+                    <li>Pylint code analysis passed.</li>
+                    <li>Manual account registration and login were tested.</li>
+                    <li>Separate user game histories were verified.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>Design Decisions</h2>
+                <p>
+                    SQLite was used to store user accounts and game
+                    results. Each game history record is associated
+                    with a user ID so users only see their own results.
+                    Passwords are stored as hashes rather than
+                    plain-text values.
+                </p>
+            </section>
+
+            <section>
+                <h2>What I Learned</h2>
+                <p>
+                    This project helped me improve my understanding
+                    of Flask routes, database relationships, user
+                    authentication, password hashing, automated
+                    testing, and GitHub collaboration.
+                </p>
+            </section>
+
+            <section>
+                <h2>Future Improvements</h2>
+                <ul>
+                    <li>Add additional game statistics.</li>
+                    <li>Improve the visual design and responsiveness.</li>
+                    <li>Add more account security features.</li>
+                    <li>Deploy the application online.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>Project Repository</h2>
+                <p>
+                    <a href="https://github.com/brandon-2006/RPS-001"
+                       target="_blank" rel="noopener noreferrer">
+                        View RPS-001 on GitHub
+                    </a>
+                </p>
+            </section>
+        </article>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Brandon Guaman</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
